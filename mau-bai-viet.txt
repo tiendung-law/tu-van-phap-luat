@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>[TIÊU ĐỀ BÀI] | Nguyễn Tiến Dũng – Tư vấn pháp luật</title>
+  <meta name="description" content="[MÔ TẢ NGẮN, ĐÚNG VỚI NỘI DUNG BÀI]">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main>
+    <article>
+      <h1>[TIÊU ĐỀ BÀI]</h1>
+
+      <p>[ĐOẠN MỞ ĐẦU]</p>
+
+      <h2>[ĐỀ MỤC 1]</h2>
+      <p>[NỘI DUNG PHẦN 1]</p>
+
+      <h2>[ĐỀ MỤC 2]</h2>
+      <p>[NỘI DUNG PHẦN 2]</p>
+    </article>
+
+    <nav aria-label="Điều hướng bài viết">
+      <p><a href="danh-muc.html">Xem bài viết theo lĩnh vực</a></p>
+      <p><a href="index.html#kien-thuc-phap-luat">Về danh sách trên trang chủ</a></p>
+    </nav>
+  </main>
+</body>
+</html>
