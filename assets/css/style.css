@@ -626,6 +626,7 @@ input, select, textarea {
 }
 .trang-chu-hanh-dong {
   display: flex;
+  align-items: flex-start;
   flex-wrap: wrap;
   gap: 10px;
   margin: 16px 0;
@@ -641,7 +642,7 @@ input, select, textarea {
 }
 
 .trang-chu-noi-bat {
-  margin: 20px 0;
+  margin:  0;
   padding: 16px;
   border: 1px solid #dbe3ee;
   border-radius: 8px;
@@ -665,4 +666,57 @@ input, select, textarea {
 
 .danh-muc-nhom h2 {
   margin-top: 0;
+}
+
+/* Dieu chinh giao dien trang chu tren dien thoai */
+@media (max-width: 600px) {
+    .trang-chu-hanh-dong .trang-chu-noi-bat {
+        flex: 0 0 100%;
+        width: 100%;
+        box-sizing: border-box;
+        margin: 0;
+    }
+}
+
+/* TOI UU GIAO DIEN WEBSITE TREN DIEN THOAI */
+@media (max-width: 600px) {
+
+    /* Can chinh cac nut tren trang chu */
+    .trang-chu-hanh-dong {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: stretch;
+    }
+
+    /* Hai nut dau hien thi can doi */
+    .trang-chu-hanh-dong .trang-chu-nut {
+        flex: 1 1 calc(50% - 5px);
+        box-sizing: border-box;
+        text-align: center;
+        margin: 0;
+    }
+
+    /* Nut xem theo linh vuc chiem mot hang */
+    .trang-chu-hanh-dong .trang-chu-nut:last-of-type {
+        flex-basis: 100%;
+    }
+
+    /* Khung bai viet noi bat */
+    .trang-chu-hanh-dong .trang-chu-noi-bat {
+        flex: 0 0 100%;
+        width: 100%;
+        box-sizing: border-box;
+        margin: 6px 0 0;
+    }
+
+    /* Hinh anh khong tran khoi man hinh */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+/* Điều chỉnh chiều cao các nút hành động */
+.trang-chu-hanh-dong {
+    align-items: flex-start;
 }
