@@ -82,16 +82,25 @@ body {
     margin-bottom: 30px;
 }
 
+
 .menu a {
     color: white;
     text-decoration: none;
     font-weight: bold;
     margin: 0 15px;
+    border-radius: 6px;
+    transition: color 0.3s ease, background-color 0.3s ease;
 }
 
-.menu a:hover {
+
+
+.menu a:hover,
+.menu a:focus-visible {
     color: #ffd700;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 6px;
 }
+
 .danh-sach-dich-vu {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -589,6 +598,7 @@ input, select, textarea {
         font-size: 14px;
         padding: 10px 6px;
         text-align: center;
+        margin: 0;
     }
 
     #nut-menu {
@@ -719,4 +729,11 @@ input, select, textarea {
 /* Điều chỉnh chiều cao các nút hành động */
 .trang-chu-hanh-dong {
     align-items: flex-start;
+}
+
+/* BAI 72 - MENU DANG DUOC CHON */
+.menu a.active {
+    color: #ffd700;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
 }

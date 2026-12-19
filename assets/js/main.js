@@ -257,3 +257,56 @@ window.addEventListener(
     "DOMContentLoaded",
     kiemTraViTriCuon
 );
+// BAI 72 - XAC DINH MENU DANG DUOC CHON
+function capNhatMenuDangChon() {
+    const links = document.querySelectorAll("#menu-chinh a");
+
+    const hienTai = new URL(window.location.href);
+
+    const chuanHoa = path => path.replace(/\/index\.html$/, "/");
+
+    const duongDan = chuanHoa(hienTai.pathname);
+
+    const viTri = hienTai.hash ||
+        (duongDan.endsWith("/") ? "#trang-chu" : "");
+
+    links.forEach(link => {
+        const dich = new URL(link.href);
+
+        const dangChon =
+            dich.origin === hienTai.origin &&
+            chuanHoa(dich.pathname) === duongDan &&
+            dich.hash === viTri;
+
+        link.classList.toggle("active", dangChon);
+
+        if (dangChon) {
+            link.setAttribute("aria-current",
+                dich.hash ? "location" : "page");
+        } else {
+            link.removeAttribute("aria-current");
+        }
+    });
+}
+
+window.addEventListener("DOMContentLoaded", capNhatMenuDangChon);
+window.addEventListener("hashchange", capNhatMenuDangChon);
+
+// BAI 72 - TU DONG DONG MENU TREN DIEN THOAI
+document.addEventListener("DOMContentLoaded", function () {
+    const menu = document.getElementById("menu-chinh");
+    const nut = document.getElementById("nut-menu");
+
+    if (!menu || !nut) return;
+
+    menu.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+            if (
+                menu.classList.contains("menu-mo") &&
+                getComputedStyle(nut).display !== "none"
+            ) {
+                batTatMenu();
+            }
+        });
+    });
+});
